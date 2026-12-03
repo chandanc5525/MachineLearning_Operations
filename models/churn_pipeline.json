@@ -1,0 +1,50 @@
+{
+  "model_name": "churn-xgb",
+  "version": "1.0.0",
+  "trained_on": "2026-12-04",
+  "features": {
+    "numeric": [
+      "tenure_months",
+      "monthly_charges",
+      "support_calls",
+      "senior_citizen"
+    ],
+    "categorical": [
+      "contract",
+      "internet_service",
+      "payment_method",
+      "paperless_billing"
+    ]
+  },
+  "categories": {
+    "contract": [
+      "month-to-month",
+      "one-year",
+      "two-year"
+    ],
+    "internet_service": [
+      "dsl",
+      "fiber",
+      "none"
+    ],
+    "payment_method": [
+      "bank-transfer",
+      "credit-card",
+      "electronic-check",
+      "mailed-check"
+    ],
+    "paperless_billing": [
+      "no",
+      "yes"
+    ]
+  },
+  "metrics": {
+    "test_roc_auc": 0.8429,
+    "test_f1": 0.6761
+  },
+  "threshold": 0.5,
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

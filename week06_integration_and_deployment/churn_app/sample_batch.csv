@@ -1,0 +1,26 @@
+customer_id,tenure_months,monthly_charges,support_calls,senior_citizen,contract,internet_service,payment_method,paperless_billing
+C103626,22,42.51,2,0,two-year,none,electronic-check,yes
+C103310,17,71.7,1,0,two-year,fiber,credit-card,yes
+C101142,40,67.22,3,0,two-year,fiber,electronic-check,yes
+C101767,7,62.13,1,0,Month to Month,dsl,bank-transfer,yes
+C102645,71,66.12,3,0,two-year,fiber,electronic-check,no
+C103756,14,64.24,2,0,month-to-month,fiber,mailed-check,yes
+C103087,30,80.99,2,0,month-to-month,fiber,bank-transfer,no
+C101105,53,58.7,3,0,weekly,dsl,bank-transfer,no
+C103852,9,60.66,2,0,month-to-month,dsl,credit-card,no
+C100602,29,27.39,0,0,two-year,none,electronic-check,no
+C101533,37,80.54,0,0,one-year,fiber,credit-card,no
+C101707,3,40.29,3,0,month-to-month,none,mailed-check,yes
+C100250,34,-5.0,0,0,one-year,fiber,credit-card,yes
+C103216,10,52.02,0,1,month-to-month,dsl,mailed-check,yes
+C100693,50,42.62,0,0,month-to-month,none,electronic-check,yes
+C102914,12,59.02,3,0,month-to-month,dsl,mailed-check,yes
+C103795,29,64.55,0,0,one-year,dsl,bank-transfer,no
+C102927,72,18.0,0,0,one-year,none,mailed-check,no
+C101522,17,78.3,3,0,two-year,fiber,electronic-check,yes
+C100883,23,94.26,4,0,month-to-month,fiber,electronic-check,no
+C102622,7,65.56,4,0,month-to-month,fiber,mailed-check,no
+C103416,26,87.67,1,0,one-year,fiber,bank-transfer,yes
+C100623,2,48.28,1,0,month-to-month,none,bank-transfer,yes
+C102693,31,18.0,0,0,two-year,none,electronic-check,yes
+C100198,13,90.2,4,0,month-to-month,fiber,credit-card,yes

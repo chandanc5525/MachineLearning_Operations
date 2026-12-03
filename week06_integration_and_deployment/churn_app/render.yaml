@@ -1,0 +1,20 @@
+# Render Blueprint for the API. In Render: New > Blueprint > pick this repo.
+# The UI goes to Streamlit Community Cloud instead (see README).
+services:
+  - type: web
+    name: churn-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.api
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true          # Render creates a random secret
+      - key: API_USERNAME
+        sync: false                  # you type the value in the dashboard
+      - key: API_PASSWORD
+        sync: false
+      - key: CORS_ORIGINS
+        value: '["https://your-app-name.streamlit.app"]'

@@ -1,0 +1,12 @@
+# API service. scikit-learn and xgboost MUST match models/churn_pipeline.json -> library_versions
+fastapi==0.165.1
+uvicorn[standard]==0.54.0
+pydantic==2.13.5
+pydantic-settings==2.16.4
+pyjwt==2.15.0
+python-multipart==0.0.32
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib
