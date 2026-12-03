@@ -73,6 +73,3 @@ dayNN_topic/
 - `bootcamp.data`: the churn, mall-customer and SMS datasets (generated with a fixed seed, so every learner sees the same rows)
 - `bootcamp.plots`: consistent figure style; `save(fig, __file__, name)` writes to `outputs/`
 
-## Week 5 and your FastAPI chapters
-
-Week 5 follows the `FastAPI/` chapters of the *FastAPI_BootCamp_For_CorporateProfessionals* repo and builds the same TaskFlow API day by day. Two deliberate differences: passwords use `bcrypt` directly and tokens use `PyJWT` (passlib is unmaintained, and current FastAPI docs use PyJWT), and models use Pydantic v2 `ConfigDict` instead of `class Config`.
